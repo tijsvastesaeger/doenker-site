@@ -1,0 +1,35 @@
+# Doorverwijzingen van de oude WordPress-site naar de nieuwe structuur.
+# Formaat (statichost.eu): oud-adres   nieuw-adres   statuscode
+# 301 = permanent verhuisd: Google neemt de waarde van de oude pagina mee.
+# Lijst opgemaakt op 26 december 2026 uit doenker.be/wp-sitemap.xml.
+
+# Berichten: datum valt weg, alles komt onder /schrijfsels/
+/2025/09/30/dit-kunstwerk-is-59-miljoen-euro-waard/   /schrijfsels/dit-kunstwerk-is-59-miljoen-euro-waard/   301
+/2025/06/25/uitnodigingen-in-gebiedende-wijs-voor-design-museum-gent/   /werk/de40-design-museum-gent/   301
+/2024/11/24/lst-circus/   /werk/landschapstekening-circus/   301
+/2024/11/08/een-leefbaar-inkomen-in-de-cultuursector-begint-bij-inzicht-in-je-financien/   /schrijfsels/een-leefbaar-inkomen-in-de-cultuursector-begint-bij-inzicht-in-je-financien/   301
+/2023/08/08/impact-van-digitalisering-op-de-kunsten/   /schrijfsels/impact-van-digitalisering-op-de-kunsten/   301
+/2023/03/20/ondernemerschap-in-cultuur/   /schrijfsels/ondernemerschap-in-cultuur/   301
+/2022/11/29/ambities-versus-draagkracht/   /schrijfsels/ambities-versus-draagkracht/   301
+/2021/12/14/innovatie-in-cultuur-2/   /schrijfsels/innovatie-in-cultuur/   301
+/2021/10/21/innovatie-in-cultuur-2-3/   /schrijfsels/innovatie-in-cultuur/   301
+/2021/09/15/innovatie-in-cultuur/   /schrijfsels/innovatie-in-cultuur/   301
+/2021/05/25/van-online-community-tot-verdienmodel/   /schrijfsels/van-online-community-tot-verdienmodel/   301
+/2020/06/25/hoe-bepaal-je-de-prijs-van-je-kunstwerk/   /schrijfsels/hoe-bepaal-je-de-prijs-van-je-kunstwerk/   301
+/2020/01/20/over-vernieuwing-in-kunst-encultuureducatie-en-in-de-kunst/   /schrijfsels/over-vernieuwing-in-kunst-en-cultuureducatie/   301
+
+# Pagina's
+/kunstendecreet/   /tools/begrotingstool-kunstendecreet/   301
+/doenker-doet/   /wat-ik-doe/   301
+/doenker-deed/   /werk/   301
+/wat-ik-zoal-deed/   /werk/   301
+/makers-onder-elkaar/   /schrijfsels/makers-onder-elkaar/   301
+# /contact/, /privacy/ en /rocquigny/ behouden hun adres: geen doorverwijzing nodig.
+
+# Archieven, categorieën en tags
+/category/*   /schrijfsels/   301
+/tag/*   /schrijfsels/   301
+/author/*   /over/   301
+/feed/*   /schrijfsels/   301
+/feed   /schrijfsels/   301
+/20*   /schrijfsels/   301

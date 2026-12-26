@@ -1,16 +1,105 @@
 ---
-const { title = "Doenker", description = "" } = Astro.props;
+// Basislayout voor elke pagina, met alles wat zoekmachines en sociale media lezen.
+//
+// Props:
+//   title        paginatitel (max. ca. 60 tekens), verschijnt in Google en in de browsertab
+//   description  samenvatting (max. ca. 155 tekens), verschijnt onder de titel in Google
+//   image        deelafbeelding voor LinkedIn e.d. (pad onder /public), standaard de algemene
+//   type         "website" (standaard) of "article" voor een schrijfsel
+//   published    publicatiedatum (ISO), alleen voor artikels
+//   noindex      true voor pagina's die niet in Google horen (bv. 404, bedankpagina)
+//   schema       extra gestructureerde gegevens (object of lijst van objecten)
+const {
+  title = "Doenker",
+  description = "",
+  image = "/img/og-doenker.png",
+  type = "website",
+  published,
+  noindex = false,
+  schema,
+} = Astro.props;
+
+const site = Astro.site ?? new URL("https://doenker.be");
+const canonical = new URL(Astro.url.pathname, site).href;
+const imageUrl = new URL(image, site).href;
+
+// Wie Doenker is, voor Google en AI-zoekmachines. Op elke pagina hetzelfde.
+const organisatie = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://doenker.be/#doenker",
+  name: "Doenker",
+  legalName: "Doenker Comm.V",
+  url: "https://doenker.be/",
+  logo: "https://doenker.be/img/doenker-logo.png",
+  image: imageUrl,
+  description:
+    "Strategie, procesbegeleiding en onderzoek voor organisaties in kunst, erfgoed en sociaal-cultureel werk.",
+  email: "tijs@doenker.be",
+  telephone: "+32496181945",
+  vatID: "BE0750838594",
+  foundingDate: "2009",
+  areaServed: { "@type": "Country", name: "België" },
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "August Van Bockxstaelestraat 35",
+    postalCode: "9050",
+    addressLocality: "Ledeberg (Gent)",
+    addressCountry: "BE",
+  },
+  knowsAbout: [
+    "beleidsplanning",
+    "procesbegeleiding",
+    "Kunstendecreet",
+    "Cultureelerfgoeddecreet",
+    "subsidiedossiers",
+    "begroting en cijferbijlage",
+    "burgerparticipatie",
+    "cultuurbeleid",
+  ],
+  founder: {
+    "@type": "Person",
+    "@id": "https://doenker.be/#tijs",
+    name: "Tijs Vastesaeger",
+    jobTitle: "Strategisch adviseur en procesbegeleider",
+    worksFor: { "@id": "https://doenker.be/#doenker" },
+    sameAs: [
+      "https://schoolofartsgent.be/en/people/tijs-vastesaeger",
+      "https://stuurkunst.be/",
+    ],
+  },
+};
+
+const extra = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
+const jsonld = [organisatie, ...extra];
 ---
 <!doctype html>
-<html lang="nl">
+<html lang="nl-BE">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title}</title>
   <meta name="description" content={description}>
+  <link rel="canonical" href={canonical}>
+  {noindex && <meta name="robots" content="noindex, follow">}
+
+  <meta property="og:site_name" content="Doenker">
+  <meta property="og:locale" content="nl_BE">
+  <meta property="og:type" content={type}>
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={canonical}>
+  <meta property="og:image" content={imageUrl}>
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  {published && <meta property="article:published_time" content={published}>}
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="icon" href="/img/doenker-symbool.png">
+  <link rel="sitemap" href="/sitemap-index.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Source+Code+Pro:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+  <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
   <style is:global>
     body { margin: 0; background: #FBFAF8; }
     a { color: #424242; }
