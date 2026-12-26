@@ -13,7 +13,7 @@ origineel: "https://doenker.be/2025/09/30/dit-kunstwerk-is-59-miljoen-euro-waard
 
 Hoe krijg ik studenten geprikkeld om te reflecteren over de waarde van cultuur? Het is het soort uitdaging die mij goesting geeft om veel uit de kast te halen. Deze keer koos ik voor wat input, wat quizvragen, een oefening en een stellingenspel. En beginnen deed ik met de aankondiging dat ik hen straks zou vragen om ja of nee te zeggen op de vraag of een banaan met ducttape aan de muur 5,9 miljoen euro waard zou kunnen zijn.
 
-![Gastcollege over de waarde van cultuur](https://doenker.be/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-03-at-09.58.36-1.jpeg)
+![Gastcollege over de waarde van cultuur](/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-03-at-09.58.36-1.jpeg)
 
 Ik liet de studenten stemmen op de vraag "kost cultuur meer aan de samenleving dan het opbrengt?" en leidde hen vervolgens door de wondere wereld van subsidies, federaal cultuurbeleid (fiscaliteit, kunstwerkuitkering, wetgeving rond auteursrechten) en stedelijke overheidsfinanciën.
 
@@ -25,7 +25,7 @@ Als oefening deelde ik ze op in vier groepjes. Elk groepje kreeg vier enveloppes
 
 Daarna was het aan hen: geef elk van deze vier mensen een stoel in de zaal. Schrijf op de buitenkant van de enveloppe hoeveel zij zelf betaald hebben voor hun ticket, en op een briefje aan de binnenkant hoeveel subsidie eraan wordt toegevoegd. Maar zorg er in elk geval voor dat de opera niet failliet gaat. Wie subsidies wil verminderen, moet andere inkomsten laten stijgen. Ik maakte daarom ook een Excel-bestand waarin ze cijfers konden ingeven en meteen het resultaat zagen.
 
-![Studenten aan de slag met de opera-oefening](https://doenker.be/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-03-at-09.58.36-3.jpeg)
+![Studenten aan de slag met de opera-oefening](/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-03-at-09.58.36-3.jpeg)
 
 Niemand van de studenten liet een bezoeker, zelfs in rang 1, meer betalen dan 160 euro voor een opera-avond. In het algemeen wijzigden ze niet gek veel aan de bestaande prijszetting, en dus evenmin aan de mate waarin opera gesubsidieerd wordt. De waarde van opera en ballet voor de samenleving: minstens 30 miljoen.
 
@@ -41,4 +41,4 @@ En de banaan? Bijna niemand kon zich inbeelden dat een banaan zoveel geld waard 
 
 Eens een banaan, altijd een banaan. Wat de kunst daar ook van vindt.
 
-![Het stellingenspel](https://doenker.be/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-03-at-09.58.36-2.jpeg)
+![Het stellingenspel](/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-03-at-09.58.36-2.jpeg)

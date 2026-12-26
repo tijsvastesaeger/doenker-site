@@ -19,6 +19,6 @@ Op 2 december 2022 presenteerden we de voorlopige bevindingen op [VR Days, Immer
 
 In juni 2023 volgde het [Final Event of the Atypical Work Project in Madrid](https://fia-actors.com/2023/07/07/meeting-report-final-event-of-the-atypical-work-project-madrid-conference-8-9-june-23/), waar de resultaten werden gedeeld en getoetst in een breder Europees forum.
 
-<a class="download" href="https://doenker.be/wp-content/uploads/2025/09/DIGITAL_WORKING_EN.pdf">Download de studie (PDF, Engels)</a>
+<a class="download" href="/wp-content/uploads/2025/09/DIGITAL_WORKING_EN.pdf">Download de studie (PDF, Engels)</a>
 
 In 2025 en 2026 volgde een tweede studie, over de impact van AI op hetzelfde werkveld. De publicatie daarvan volgt nog.

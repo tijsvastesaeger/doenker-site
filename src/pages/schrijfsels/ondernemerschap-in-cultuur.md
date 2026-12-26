@@ -15,4 +15,4 @@ Ik zette ook een ingekorte samenvatting van de samenvatting op papier.
 
 ### 15 uitnodigingen in gebiedende wijs om te ondernemen in cultuur
 
-<a class="download" href="https://doenker.be/wp-content/uploads/2025/09/ondernemen-in-Cultuur.pdf">Download de 15 uitnodigingen (PDF)</a>
+<a class="download" href="/wp-content/uploads/2025/09/ondernemen-in-Cultuur.pdf">Download de 15 uitnodigingen (PDF)</a>

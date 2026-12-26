@@ -18,9 +18,9 @@ Voor het beleidsplanningsproces van een organisatie koos ik ervoor om die draagk
 Tijdens de werksessie puzzelde het team met de activiteiten per doelstelling. De lengte van de tafel was gelijk aan de totale draagkracht, en er mochten niet meer activiteiten op dan er op de tafel pasten. Zo werd het hele team betrokken bij de moeilijke keuzes voor de volgende beleidsperiode.
 
 <div class="gallery">
-<img src="https://doenker.be/wp-content/uploads/2025/09/IMG_2396-768x1024.jpg" alt="Houten blokjes per activiteit" loading="lazy">
-<img src="https://doenker.be/wp-content/uploads/2025/09/IMG_2388-768x1024.jpg" alt="Puzzelen met activiteiten per doelstelling" loading="lazy">
-<img src="https://doenker.be/wp-content/uploads/2025/09/IMG_2393-768x1024.jpg" alt="De tafel als draagkracht" loading="lazy">
-<img src="https://doenker.be/wp-content/uploads/2025/09/IMG_2390-768x1024.jpg" alt="Het team aan het werk" loading="lazy">
-<img src="https://doenker.be/wp-content/uploads/2025/09/IMG_2398-1-768x1024.jpg" alt="Keuzes maken" loading="lazy">
+<img src="/wp-content/uploads/2025/09/IMG_2396-768x1024.jpg" alt="Houten blokjes per activiteit" loading="lazy">
+<img src="/wp-content/uploads/2025/09/IMG_2388-768x1024.jpg" alt="Puzzelen met activiteiten per doelstelling" loading="lazy">
+<img src="/wp-content/uploads/2025/09/IMG_2393-768x1024.jpg" alt="De tafel als draagkracht" loading="lazy">
+<img src="/wp-content/uploads/2025/09/IMG_2390-768x1024.jpg" alt="Het team aan het werk" loading="lazy">
+<img src="/wp-content/uploads/2025/09/IMG_2398-1-768x1024.jpg" alt="Keuzes maken" loading="lazy">
 </div>
