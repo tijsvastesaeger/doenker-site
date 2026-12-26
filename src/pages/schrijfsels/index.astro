@@ -1,0 +1,27 @@
+---
+import Page from "../../components/Page.astro";
+const posts = Object.values(import.meta.glob("./*.md", { eager: true }))
+  .map((p) => ({ ...p.frontmatter, url: p.url }))
+  .sort((a, b) => b.date.localeCompare(a.date));
+const jaar = (d) => d.slice(0, 4);
+---
+<Page title="Schrijfsels | Doenker" description="Stukken uit de praktijk van Doenker: over de waarde van cultuur, beleidsplanning, financiën, onderzoek en ondernemerschap in de cultuursector.">
+<section class="wrap section" style="padding-top: 64px">
+  <div class="narrow">
+    <p class="label">Schrijfsels</p>
+    <h1>Wat ik leer in organisaties</h1>
+    <p class="lead">Stukken uit de praktijk, met voorbeelden en iets wat je morgen zelf kunt doen. Plus de webinars en publicaties van de voorbije jaren.</p>
+  </div>
+</section>
+<section class="wrap" style="padding-bottom: 88px">
+  <div class="narrow">
+    {posts.map((p) => (
+      <a href={p.url} style="text-decoration: none; display: block; padding: 28px 0; border-top: 1px solid #D6D2CB">
+        <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">{p.categorie} · {jaar(p.date)}</span>
+        <span style="display: block; font-family: Oswald, sans-serif; font-size: 26px; text-transform: uppercase; color: #333333; margin: 6px 0">{p.title}</span>
+        <span style="display: block; font-size: 18px; line-height: 1.55; color: #424242">{p.description}</span>
+      </a>
+    ))}
+  </div>
+</section>
+</Page>

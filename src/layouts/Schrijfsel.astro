@@ -1,0 +1,40 @@
+---
+// Layout voor één schrijfsel (Markdown-bestand in src/pages/schrijfsels/).
+// Frontmatter: title, date (JJJJ-MM-DD), description, categorie, uitgelicht (optioneel)
+import Page from "../components/Page.astro";
+const { frontmatter } = Astro.props;
+const datum = new Date(frontmatter.date).toLocaleDateString("nl-BE", { day: "numeric", month: "long", year: "numeric" });
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: frontmatter.title,
+  datePublished: frontmatter.date,
+  author: { "@id": "https://doenker.be/#tijs" },
+  publisher: { "@id": "https://doenker.be/#doenker" },
+  description: frontmatter.description,
+};
+---
+<Page title={`${frontmatter.title} | Doenker`} description={frontmatter.description} type="article" published={frontmatter.date} schema={schema}>
+<article class="wrap section" style="padding-top: 56px">
+  <div class="narrow" style="margin: 0 auto">
+    <p class="label"><a href="/schrijfsels/" style="color: inherit; text-decoration: none">Schrijfsels</a> · {frontmatter.categorie}</p>
+    <h1 style="font-size: 46px">{frontmatter.title}</h1>
+    <p style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #6B6B6B; margin: 20px 0 40px">{datum}</p>
+    <div class="prose"><slot /></div>
+    <hr style="border: 0; border-top: 1px solid #D6D2CB; margin: 64px 0 32px">
+    <p><a class="mono-link" href="/schrijfsels/">← Alle schrijfsels</a></p>
+  </div>
+</article>
+</Page>
+
+<style is:global>
+  .prose h2, .prose h3 { margin: 48px 0 16px; }
+  .prose h3 { color: #C2164F; font-size: 22px; }
+  .prose img { max-width: 100%; height: auto; display: block; margin: 32px 0; }
+  .prose blockquote { margin: 24px 0; padding-left: 20px; border-left: 4px solid #E31C60; font-style: italic; }
+  .prose .video { position: relative; aspect-ratio: 16 / 9; margin: 32px 0; background: #E4E1DC; }
+  .prose .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .prose .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 32px 0; }
+  .prose .gallery img { margin: 0; aspect-ratio: 3 / 4; object-fit: cover; width: 100%; }
+  .prose .download { display: inline-block; font-family: 'Source Code Pro', monospace; font-size: 15px; background: #424242; color: #FFFFFF; padding: 14px 20px; text-decoration: none; border-radius: 2px; margin: 8px 0; }
+</style>
