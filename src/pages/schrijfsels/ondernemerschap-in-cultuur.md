@@ -3,7 +3,7 @@ layout: ../../layouts/Schrijfsel.astro
 title: "Ondernemerschap in cultuur"
 date: "2023-03-20"
 description: "Als gastheer van een inspiratiedag van de stad Antwerpen vatte ik de dag samen in vijftien uitnodigingen in de gebiedende wijs."
-categorie: "Ondernemerschap"
+categorie: "Chef samenvatting"
 origineel: "https://doenker.be/2023/03/20/ondernemerschap-in-cultuur/"
 ---
 
