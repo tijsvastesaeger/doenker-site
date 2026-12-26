@@ -9,9 +9,14 @@ export const cases = [
     soort: "Participatie",
     wie: "Design Museum Gent, tentoonstelling Public Matter(s)",
     jaar: "2024-2025",
+    samen: "samen met Lies Terryn",
+    beeld: "/img/case-de40.jpg",
+    beeldAlt: "Deelnemers van het burgerpanel buigen zich over bakken met bouwblokjes en bouwen samen een maquette.",
+    beeldCredit: "Foto: Wannes Nimmegeers",
+    lees: { href: "/wp-content/uploads/2025/09/DE40_eindrapport-FINAL-20250619-scrn-spread-LR.pdf.pdf", label: "Lees het eindrapport van DE40 (pdf)" },
     vraag: "Hoe wordt het museum een plek waar iedereen zich welkom en uitgenodigd voelt, ook wie er vandaag nooit komt?",
     aanpak: [
-      "Een representatief geloot panel van veertig inwoners kwam twee weekends samen, telkens twee volle dagen. Ik ontwierp en begeleidde het traject: actieve werkvormen, ruimte voor stille stemmen, en een duidelijke afspraak over wat het museum met de adviezen doet.",
+      "Een representatief geloot panel van veertig inwoners kwam twee weekends samen, eind april en half mei 2025, telkens twee volle dagen. Ik ontwierp en begeleidde het traject: actieve werkvormen, ruimte voor stille stemmen, en een duidelijke afspraak over wat het museum met de adviezen doet.",
     ],
     resultaat: [
       "Meer dan honderd concrete adviezen, in juni 2025 overgemaakt aan het museum. Het rapport ordende ze in negentien thema's.",

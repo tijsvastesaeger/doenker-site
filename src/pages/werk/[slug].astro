@@ -16,7 +16,7 @@ const omschrijving = `${c.titel}. ${c.vraag}`.slice(0, 158);
     <h1 style="font-size: 46px">{c.titel}</h1>
     <p style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #5E5E5E; margin: 20px 0 48px">{c.wie} · {c.jaar}{c.samen ? ` · ${c.samen}` : ""}</p>
 
-    {c.beeld && <figure style="margin: 0 0 48px"><img src={c.beeld} alt={c.beeldAlt} style="width: 100%; height: auto; display: block" loading="eager"></figure>}
+    {c.beeld && <figure style="margin: 0 0 48px"><img src={c.beeld} alt={c.beeldAlt} style="width: 100%; height: auto; display: block" loading="eager">{c.beeldCredit && <figcaption style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #5E5E5E; margin-top: 8px">{c.beeldCredit}</figcaption>}</figure>}
     <section class="blok">
       <span class="step-nr">Vraag</span>
       <p class="vraag">{c.vraag}</p>
