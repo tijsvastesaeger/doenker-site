@@ -39,6 +39,8 @@ export const cases = [
   },
   {
     slug: "bruzz",
+    beeld: "/img/case-bruzz.jpg",
+    beeldAlt: "Teamsessie van BRUZZ onder een zolderdak, het team staat rond de spreker, op het scherm: BRUZZ beleidsplan, traject procesbegeleiding Doenker-Veerman.",
     pijler: "Doen",
     titel: "Het hele team aan het woord",
     kort: "BRUZZ",

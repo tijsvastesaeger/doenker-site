@@ -20,6 +20,7 @@ import { cases, opdrachtgevers } from "../../data/cases.js";
         <div class="grid" style="gap: 32px">
           {cases.filter((c) => c.pijler === p).map((c) => (
             <a href={`/werk/${c.slug}/`} class="card case-card">
+              {c.beeld && <img src={c.beeld} alt="" class="case-beeld" loading="lazy">}
               <span class="step-nr">{c.soort} · {c.jaar}</span>
               <h2 style="font-size: 26px; margin-bottom: 12px">{c.titel}</h2>
               <p style="font-size: 16px; margin: 0 0 8px; color: #5E5E5E">{c.wie}</p>
@@ -50,6 +51,7 @@ import { cases, opdrachtgevers } from "../../data/cases.js";
 <style>
   .case-card { display: flex; flex-direction: column; text-decoration: none; color: #424242; border-top: 4px solid #E31C60; transition: transform .15s ease; }
   .case-card h2 { hyphens: auto; overflow-wrap: break-word; }
+  .case-beeld { width: calc(100% + 56px); max-width: none; margin: -28px -28px 24px; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
   .case-card:hover { transform: translateY(-3px); }
   .klanten { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 10px 12px; }
   .klanten li { margin: 0; font-family: 'Source Code Pro', monospace; font-size: 14px; line-height: 1.4; padding: 8px 12px; border: 1px solid #D6D2CB; background: #FFFFFF; }
