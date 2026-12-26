@@ -107,6 +107,58 @@ export const cases = [
       "Negen dossiers, tijdig ingediend. De beslissingen volgen in 2027.",
     ],
   },
+  {
+    slug: "bisart",
+    pijler: "Delen",
+    titel: "Van artistieke praktijk naar leefbare loopbaan",
+    kort: "BISART",
+    soort: "Opleiding",
+    wie: "BISART (business & art), Cultuurloket in opdracht van VDAB",
+    jaar: "sinds 2022",
+    vraag: "Hoe help je werkzoekende kunstenaars en technici om van hun artistieke praktijk een loopbaan te maken waarvan ze kunnen leven?",
+    aanpak: [
+      "BISART is een opleidingstraject van vier weken, in vier modules en 24 sessies, waarin fysieke en digitale lessen elkaar afwisselen. Telkens krijgen een vijftiental kunstenaars en technici een intensieve duik in zakelijke en ondernemende vaardigheden, van verdienmodel en prijszetting tot netwerk en auteursrechten.",
+      "Ik ben mee coördinator van het programma en was coach-coördinator van de groepen in Gent: van het intakegesprek tot de begeleiding van elke deelnemer, met gastdocenten die elk hun eigen expertise meebrengen.",
+    ],
+    resultaat: [
+      "Elk jaar meerdere groepen in Antwerpen, Gent en Vlaams-Brabant. Deelnemers gaven het traject in de evaluaties gemiddeld rond acht op tien. Na afloop starten sommigen in bijberoep, anderen in hoofdberoep.",
+    ],
+  },
+  {
+    slug: "waarde-van-cultuur",
+    pijler: "Delen",
+    titel: "Wat is cultuur waard?",
+    kort: "Artevelde",
+    soort: "Gastcollege",
+    wie: "Artevelde Hogeschool, studenten eventmanagement",
+    jaar: "jaarlijks",
+    vraag: "Hoe laat je een veertigtal studenten eventmanagement nadenken over de waarde van cultuur, filosofisch en met cijfers?",
+    aanpak: [
+      "Geen hoorcollege, wel een stemming, quizvragen en een stellingenspel. In een rollenspel verdeelden de studenten de stoelen in een operazaal over vier persona's: wie betaalt hoeveel, en hoeveel subsidie komt erbij, zonder dat de opera failliet gaat?",
+    ],
+    resultaat: [
+      "Een workshop die elk jaar terugkomt, en een schrijfsel over de vraag of een banaan met ducttape 5,9 miljoen euro waard is.",
+    ],
+    lees: { href: "/schrijfsels/dit-kunstwerk-is-59-miljoen-euro-waard/", label: "Lees het verslag van het gastcollege" },
+  },
+  {
+    slug: "makers-onder-elkaar",
+    pijler: "Delen",
+    titel: "Makers onder elkaar",
+    kort: "Timelab",
+    soort: "Workshops",
+    wie: "Makers en kunstenaars, in Timelab Gent",
+    jaar: "2026",
+    samen: "samen met Lies Terryn",
+    vraag: "Waar praten makers en kunstenaars over als het niet over hun werk gaat, maar over hoe ze het volhouden?",
+    aanpak: [
+      "Drie gratis avonden in Timelab, telkens rond één thema: omgaan met je imposter, focus versus afleiding, en vragen wat je waard bent. Korte input, en vooral veel ruimte om uit te wisselen.",
+    ],
+    resultaat: [
+      "Een reeks die in het voorjaar van 2026 liep en zich leent voor een vervolg.",
+    ],
+    lees: { href: "/schrijfsels/makers-onder-elkaar/", label: "Lees de aankondiging" },
+  },
 ];
 
 // Opdrachtgevers voor de lijst onderaan /werk/. In opsommingen mogen alle namen.
