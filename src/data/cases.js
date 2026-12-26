@@ -25,6 +25,8 @@ export const cases = [
   },
   {
     slug: "n100-gemeenschapscentra-brussel",
+    beeld: "/img/case-n100.jpg",
+    beeldAlt: "Honderd Brusselaars staan verspreid over een podiumvloer met lijnen en stellen zich op bij hun antwoord. Op het scherm een vraag in het Nederlands, Frans en Engels over wat de gemeenschapscentra voor hen kunnen doen.",
     pijler: "Doen",
     titel: "Een missiekompas voor de Brusselse gemeenschapscentra",
     kort: "N100",
