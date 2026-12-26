@@ -1,32 +1,21 @@
 ---
 import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
 ---
-<Base title="Doenker | Beleidsplanning en procesbegeleiding voor cultuur" description="Tijs Vastesaeger begeleidt organisaties in kunst, erfgoed en sociaal-cultureel werk bij beleidsplannen, subsidiedossiers, onderzoek en participatie. Gent, sinds 2009.">
+<Base title="Doenker | Een doener en denker voor de cultuursector" description="Tijs Vastesaeger begeleidt organisaties in kunst, erfgoed en sociaal-cultureel werk bij beleidsplannen, subsidiedossiers, onderzoek en participatie. Gent, sinds 2009.">
 <div style="font-family: 'Source Serif 4', Georgia, serif; color: #424242; background: #FBFAF8; width: 100%">
 
-<header style="max-width: 1200px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
-  <a href="/" aria-label="Doenker, naar de homepage" style="display: block"><img src="/img/doenker-logo.png" alt="Doenker, doener / denker" style="height: 72px; width: auto; display: block"></a>
-  <nav aria-label="Hoofdmenu" style="display: flex; flex-wrap: wrap; gap: 28px; font-family: 'Source Code Pro', monospace; font-size: 15px; align-items: center">
-    <a href="#diensten" style="text-decoration: none">Wat ik doe</a>
-    <a href="#werk" style="text-decoration: none">Werk</a>
-    <a href="#schrijfsels" style="text-decoration: none">Schrijfsels</a>
-    <a href="#werkvormen" style="text-decoration: none">Werkvormen</a>
-    <a href="#tools" style="text-decoration: none">Tools</a>
-    <a href="#rocquigny" style="text-decoration: none">Rocquigny</a>
-    <a href="#over" style="text-decoration: none">Over</a>
-    <a href="#" style="text-decoration: none; color: #767676">EN</a>
-    <a href="#contact" style="text-decoration: none; background: #E31C60; color: #FFFFFF; padding: 12px 18px; border-radius: 2px">Laten we praten</a>
-  </nav>
-</header>
+<Header />
 
 <section style="max-width: 1200px; margin: 0 auto; padding: 72px 40px 88px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-end">
   <div style="flex: 999 1 560px; min-width: 0">
-    <p style="margin: 0 0 20px; font-family: 'Source Code Pro', monospace; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #C2164F">doener | denker voor de cultuursector</p>
-    <h1 style="margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 60px; line-height: 1.08; text-transform: uppercase; color: #333333">Van wens naar werkelijkheid.</h1>
+    <p style="margin: 0 0 20px; font-family: 'Source Code Pro', monospace; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #C2164F">voor de cultuursector, sinds 2009</p>
+    <h1 style="margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 60px; line-height: 1.08; text-transform: uppercase; color: #333333">Een doener en denker voor u.</h1>
     <p style="margin: 28px 0 0; font-size: 21px; line-height: 1.55; max-width: 640px">Ik help organisaties in kunst, erfgoed en sociaal-cultureel werk om te kiezen wat ze willen, en dat ook waar te maken. Ik stap een tijd mee in je organisatie, denk mee als collega en kijk tegelijk met een frisse blik. Met een hart voor mensen en inhoud, en een passie voor Excel.</p>
     <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 36px">
-      <a href="#contact" style="font-family: 'Source Code Pro', monospace; font-size: 15px; text-decoration: none; background: #424242; color: #FFFFFF; padding: 16px 24px; border-radius: 2px">Plan een kennismaking</a>
-      <a href="#werk" style="font-family: 'Source Code Pro', monospace; font-size: 15px; padding: 16px 8px; color: #424242">Bekijk het werk →</a>
+      <a href="/contact/" style="font-family: 'Source Code Pro', monospace; font-size: 15px; text-decoration: none; background: #424242; color: #FFFFFF; padding: 16px 24px; border-radius: 2px">Plan een kennismaking</a>
+      <a href="/werk/" style="font-family: 'Source Code Pro', monospace; font-size: 15px; padding: 16px 8px; color: #424242">Bekijk het werk →</a>
     </div>
   </div>
   <div class="stripes" aria-hidden="true" style="flex: 1 1 280px; height: 340px; min-width: 240px; border-radius: 2px"></div>
@@ -42,19 +31,19 @@ import Base from "../layouts/Base.astro";
 <section id="diensten" style="max-width: 1200px; margin: 0 auto; padding: 96px 40px; box-sizing: border-box">
   <h2 style="margin: 0 0 48px; font-family: Oswald, sans-serif; font-weight: 500; font-size: 40px; text-transform: uppercase; color: #333333">Wat ik doe</h2>
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px">
-    <a href="#" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px; border-top: 4px solid #E31C60; padding-top: 24px">
+    <a href="/wat-ik-doe/#doen" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px; border-top: 4px solid #E31C60; padding-top: 24px">
       <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #C2164F">01 · Doen</span>
       <span style="font-family: Oswald, sans-serif; font-size: 28px; text-transform: uppercase; color: #333333">Strategie en procesbegeleiding</span>
       <span style="font-size: 18px; line-height: 1.55; color: #424242">De wijsheid zit al in je organisatie. Ik zorg dat alle stemmen gehoord worden, en dat er daarna ook echt gekozen wordt. Het resultaat is een plan dat geen verplicht nummer is, maar een werkinstrument.</span>
       <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #424242; text-decoration: underline">Hoe een traject loopt</span>
     </a>
-    <a href="#" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px; border-top: 4px solid #E31C60; padding-top: 24px">
+    <a href="/wat-ik-doe/#denken" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px; border-top: 4px solid #E31C60; padding-top: 24px">
       <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #C2164F">02 · Denken</span>
       <span style="font-family: Oswald, sans-serif; font-size: 28px; text-transform: uppercase; color: #333333">Onderzoek</span>
       <span style="font-size: 18px; line-height: 1.55; color: #424242">Structuur vinden in chaos. Data en regelgeving ordenen, zichtbaar maken en er een verhaal uit halen waarop je kunt beslissen. Van de benchmarker voor Kunstenpunt tot een studie over AI voor FIA.</span>
       <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #424242; text-decoration: underline">Meer over onderzoek</span>
     </a>
-    <a href="#" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px; border-top: 4px solid #E31C60; padding-top: 24px">
+    <a href="/wat-ik-doe/#delen" style="text-decoration: none; display: flex; flex-direction: column; gap: 14px; border-top: 4px solid #E31C60; padding-top: 24px">
       <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #C2164F">03 · Delen</span>
       <span style="font-family: Oswald, sans-serif; font-size: 28px; text-transform: uppercase; color: #333333">Kennis delen</span>
       <span style="font-size: 18px; line-height: 1.55; color: #424242">Leertrajecten, workshops, lessen en lezingen, en af en toe chef samenvatting op een studiedag. Ook over werken met AI: laat het voor jou werken, niet omgekeerd.</span>
@@ -67,7 +56,7 @@ import Base from "../layouts/Base.astro";
   <div style="max-width: 1200px; margin: 0 auto; padding: 96px 40px; box-sizing: border-box">
     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 48px">
       <h2 style="margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 40px; text-transform: uppercase; color: #333333">Werk</h2>
-      <a href="#" style="font-family: 'Source Code Pro', monospace; font-size: 15px">Alle cases →</a>
+      <a href="/werk/" style="font-family: 'Source Code Pro', monospace; font-size: 15px">Alle cases →</a>
     </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px">
       <article style="background: #FFFFFF; display: flex; flex-direction: column">
@@ -133,7 +122,7 @@ import Base from "../layouts/Base.astro";
       <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #FF8FB3">Gratis tool</span>
       <span style="font-family: Oswald, sans-serif; font-size: 26px; text-transform: uppercase">Begrotingstool Kunstendecreet</span>
       <span style="font-size: 17px; line-height: 1.55">Een Excel om je actiebegroting en kerncijfers op te bouwen, met handleiding.</span>
-      <a href="#" style="align-self: flex-start; font-family: 'Source Code Pro', monospace; font-size: 15px; text-decoration: none; background: #E31C60; color: #FFFFFF; padding: 14px 20px; border-radius: 2px">Download de tool</a>
+      <a href="/tools/begrotingstool-kunstendecreet/" style="align-self: flex-start; font-family: 'Source Code Pro', monospace; font-size: 15px; text-decoration: none; background: #E31C60; color: #FFFFFF; padding: 14px 20px; border-radius: 2px">Download de tool</a>
     </div>
     <form style="border: 1px solid #D6D2CB; padding: 32px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF">
       <span style="font-family: Oswald, sans-serif; font-size: 24px; text-transform: uppercase; color: #333333">Nieuwe stukken in je mailbox</span>
@@ -149,7 +138,7 @@ import Base from "../layouts/Base.astro";
   <div style="max-width: 1200px; margin: 0 auto; padding: 96px 40px; box-sizing: border-box">
     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 16px">
       <h2 style="margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 40px; text-transform: uppercase; color: #333333">Werkvormen</h2>
-      <a href="#" style="font-family: 'Source Code Pro', monospace; font-size: 15px">Alle werkvormen →</a>
+      <a href="/wat-ik-doe/#werkvormen" style="font-family: 'Source Code Pro', monospace; font-size: 15px">Alle werkvormen →</a>
     </div>
     <p style="margin: 0 0 48px; font-size: 19px; line-height: 1.55; max-width: 680px">Hoe ik sessies opbouw, om zelf te gebruiken. Analoog, op groot formaat, en ja: ook met post-its. Telkens met de bron waarop ik me baseerde en een blad om te downloaden.</p>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px">
@@ -194,27 +183,12 @@ import Base from "../layouts/Base.astro";
       <p style="margin: 0 0 18px; font-size: 19px; line-height: 1.6">Als kind wilde ik van alles worden: muzikant, geschiedenisleraar, kok, advocaat. Wat bleef, is mijn drang om te creëren én mijn liefde voor strategie en structuur. Ik gaf les in kunstscholen, werkte in cultuurbeleid en verbouwde ondertussen huizen, tuinen en ideeën.</p>
       <p style="margin: 0 0 18px; font-size: 19px; line-height: 1.6">Ik was raadgever cultuur op het kabinet van de Vlaamse minister en kabinetschef cultuur in Gent. Vandaag ben ik zelfstandige in de derde generatie, docent aan KASK en medeoprichter van het collectief Stuurkunst.</p>
       <p style="margin: 0 0 18px; font-size: 19px; line-height: 1.6">Mijn logo is een Venn-diagram. Daar waar doen en denken, cijfers en mensen, weten en voelen elkaar raken, werk ik het liefst. Ik maak graag iets met mijn handen, en ik maak even graag een draaitabel.</p>
-      <a href="#" style="font-family: 'Source Code Pro', monospace; font-size: 15px">Meer over mij →</a>
+      <a href="/over/" style="font-family: 'Source Code Pro', monospace; font-size: 15px">Meer over mij →</a>
     </div>
   </div>
 </section>
 
-<footer id="contact" style="background: #2E2E2E; color: #FFFFFF">
-  <div class="stripes" aria-hidden="true" style="height: 24px; opacity: 0.9"></div>
-  <div style="max-width: 1200px; margin: 0 auto; padding: 72px 40px 56px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between">
-    <div style="flex: 999 1 480px; min-width: 0">
-      <p style="margin: 0; font-family: Oswald, sans-serif; font-size: 44px; line-height: 1.1; text-transform: uppercase">Wat is jouw definitie van succes?</p>
-      <p style="margin: 16px 0 0; font-size: 19px; line-height: 1.55; color: #E4E1DC">Een eerste gesprek is vrijblijvend. Vertel me waar je mee zit.</p>
-    </div>
-    <div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 12px; font-family: 'Source Code Pro', monospace; font-size: 15px">
-      <a href="mailto:tijs@doenker.be" style="color: #FFFFFF">tijs@doenker.be</a>
-      <a href="tel:+32496181945" style="color: #FFFFFF">0496 18 19 45</a>
-      <a href="https://www.linkedin.com/in/tijsvastesaeger/" rel="me" style="color: #FFFFFF">LinkedIn</a>
-      <a href="https://stuurkunst.be/" style="color: #FFFFFF">Stuurkunst</a>
-      <span style="color: #B8B8B8; margin-top: 12px">Doenker Comm.V · BE 0750 838 594 · Ledeberg</span>
-    </div>
-  </div>
-</footer>
+<Footer />
 
 </div>
 </Base>

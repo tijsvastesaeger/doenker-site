@@ -1,0 +1,46 @@
+---
+// Omhulsel voor een binnenpagina: kop, inhoud en voet, met de basisstijlen
+// voor lopende tekst. Props gaan door naar Base (title, description, ...).
+import Base from "../layouts/Base.astro";
+import Header from "./Header.astro";
+import Footer from "./Footer.astro";
+const props = Astro.props;
+---
+<Base {...props}>
+<div class="page">
+  <Header />
+  <main>
+    <slot />
+  </main>
+  <Footer />
+</div>
+</Base>
+
+<style is:global>
+  .page { font-family: 'Source Serif 4', Georgia, serif; color: #424242; background: #FBFAF8; width: 100%; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 40px; box-sizing: border-box; }
+  .narrow { max-width: 760px; }
+  .label { margin: 0 0 16px; font-family: 'Source Code Pro', monospace; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #C2164F; }
+  .page h1 { margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 56px; line-height: 1.08; text-transform: uppercase; color: #333333; }
+  .page h2 { margin: 0 0 24px; font-family: Oswald, sans-serif; font-weight: 500; font-size: 38px; line-height: 1.12; text-transform: uppercase; color: #333333; }
+  .page h3 { margin: 0 0 10px; font-family: Oswald, sans-serif; font-weight: 500; font-size: 24px; line-height: 1.2; text-transform: uppercase; color: #333333; }
+  .lead { font-size: 22px; line-height: 1.55; margin: 28px 0 0; }
+  .page p, .page li { font-size: 19px; line-height: 1.6; }
+  .page ul { padding-left: 1.2em; }
+  .page li { margin-bottom: 8px; }
+  .band { background: #F2EFEA; }
+  .section { padding: 88px 0; }
+  .pillar { border-top: 4px solid #E31C60; padding-top: 24px; scroll-margin-top: 24px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px; }
+  .card { background: #FFFFFF; padding: 28px; }
+  .step-nr { font-family: 'Source Code Pro', monospace; font-size: 14px; color: #C2164F; display: block; margin-bottom: 8px; }
+  .btn { display: inline-block; font-family: 'Source Code Pro', monospace; font-size: 15px; text-decoration: none; background: #E31C60; color: #FFFFFF !important; padding: 16px 24px; border-radius: 2px; }
+  .btn.dark { background: #424242; }
+  .mono-link { font-family: 'Source Code Pro', monospace; font-size: 15px; }
+  @media (max-width: 640px) {
+    .page h1 { font-size: 40px; }
+    .page h2 { font-size: 30px; }
+    .wrap { padding: 0 22px; }
+    .section { padding: 64px 0; }
+  }
+</style>
