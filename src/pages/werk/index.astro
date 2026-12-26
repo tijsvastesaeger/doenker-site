@@ -1,0 +1,50 @@
+---
+import Page from "../../components/Page.astro";
+import { cases, opdrachtgevers } from "../../data/cases.js";
+---
+<Page title="Werk | Cases van Doenker" description="Zes trajecten uit de praktijk van Doenker: participatie, strategie, onderzoek en subsidiedossiers, telkens met vraag, aanpak en resultaat.">
+
+<section class="wrap section" style="padding-top: 64px">
+  <div class="narrow">
+    <p class="label">Werk</p>
+    <h1>Wat ik deed, en hoe</h1>
+    <p class="lead">Zes trajecten van de voorbije jaren, telkens met de vraag, de aanpak en wat het opleverde. Sommige duurden maanden, andere waren een reeks scherpe sessies.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap section">
+    <div class="grid" style="gap: 32px">
+      {cases.map((c) => (
+        <a href={`/werk/${c.slug}/`} class="card case-card">
+          <span class="step-nr">{c.soort} · {c.jaar}</span>
+          <h2 style="font-size: 26px; margin-bottom: 12px">{c.titel}</h2>
+          <p style="font-size: 16px; margin: 0 0 8px; color: #5E5E5E">{c.wie}</p>
+          <p style="font-size: 17px; margin: 0 0 20px">{c.vraag}</p>
+          <span class="mono-link" style="margin-top: auto; text-decoration: underline">Lees de case →</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="narrow">
+    <h2>Ook gewerkt voor</h2>
+    <p>Een greep uit de organisaties en ondernemingen waarvoor ik de voorbije jaren werkte, als begeleider, onderzoeker, docent of sparringpartner.</p>
+  </div>
+  <ul class="klanten">
+    {opdrachtgevers.map((o) => <li>{o}</li>)}
+  </ul>
+  <p style="margin-top: 48px"><a class="btn dark" href="/contact/">Vertel wat er bij jullie speelt</a></p>
+</section>
+
+</Page>
+
+<style>
+  .case-card { display: flex; flex-direction: column; text-decoration: none; color: #424242; border-top: 4px solid #E31C60; transition: transform .15s ease; }
+  .case-card h2 { hyphens: auto; overflow-wrap: break-word; }
+  .case-card:hover { transform: translateY(-3px); }
+  .klanten { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 10px 12px; }
+  .klanten li { margin: 0; font-family: 'Source Code Pro', monospace; font-size: 14px; line-height: 1.4; padding: 8px 12px; border: 1px solid #D6D2CB; background: #FFFFFF; }
+</style>

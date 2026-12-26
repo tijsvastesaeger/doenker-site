@@ -2,6 +2,12 @@
 import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import { cases } from "../data/cases.js";
+const uitgelicht = ["de40-design-museum-gent", "n100-gemeenschapscentra-brussel", "landschapstekening-circus"].map((s) => cases.find((c) => c.slug === s));
+const posts = Object.values(import.meta.glob("./schrijfsels/*.md", { eager: true }))
+  .map((p) => ({ ...p.frontmatter, url: p.url }))
+  .sort((a, b) => b.date.localeCompare(a.date))
+  .slice(0, 5);
 ---
 <Base title="Doenker | Een doener en denker voor organisaties met een verhaal" description="Tijs Vastesaeger begeleidt organisaties en ondernemingen met een verhaal, vaak in de cultuursector, bij strategie, beleidsplannen, onderzoek en participatie. Gent, sinds 2009.">
 <div style="font-family: 'Source Serif 4', Georgia, serif; color: #424242; background: #FBFAF8; width: 100%">
@@ -59,30 +65,14 @@ import Footer from "../components/Footer.astro";
       <a href="/werk/" style="font-family: 'Source Code Pro', monospace; font-size: 15px">Alle cases →</a>
     </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px">
-      <article style="background: #FFFFFF; display: flex; flex-direction: column">
-        <div style="width: 100%; aspect-ratio: 3 / 2; background: #E4E1DC; display: flex; align-items: center; justify-content: center; font-family: 'Source Code Pro', monospace; font-size: 13px; color: #5E5E5E">Beeld case</div>
-        <div style="padding: 24px; display: flex; flex-direction: column; gap: 12px">
-          <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Onderzoek · Kunstenpunt</span>
-          <h3 style="margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 24px; line-height: 1.2; text-transform: uppercase; color: #333333">Een benchmarker voor de werkingssubsidies</h3>
-          <p style="margin: 0; font-size: 16px; line-height: 1.55"><strong>Vraag</strong> Hoe verhoudt mijn begroting zich tot vergelijkbare organisaties? <strong>Aanpak</strong> Data losgekregen bij de administratie en samen met Kunstenpunt ontsloten. <strong>Resultaat</strong> [aan te vullen]</p>
-        </div>
-      </article>
-      <article style="background: #FFFFFF; display: flex; flex-direction: column">
-        <div style="width: 100%; aspect-ratio: 3 / 2; background: #E4E1DC; display: flex; align-items: center; justify-content: center; font-family: 'Source Code Pro', monospace; font-size: 13px; color: #5E5E5E">Beeld case</div>
-        <div style="padding: 24px; display: flex; flex-direction: column; gap: 12px">
-          <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Procesbegeleiding · Design Museum Gent</span>
-          <h3 style="margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 24px; line-height: 1.2; text-transform: uppercase; color: #333333">Co-creatie voor Public Matter(s)</h3>
-          <p style="margin: 0; font-size: 16px; line-height: 1.55"><strong>Vraag</strong> [aan te vullen] <strong>Aanpak</strong> [aan te vullen] <strong>Resultaat</strong> [aan te vullen]</p>
-        </div>
-      </article>
-      <article style="background: #FFFFFF; display: flex; flex-direction: column">
-        <div style="width: 100%; aspect-ratio: 3 / 2; background: #E4E1DC; display: flex; align-items: center; justify-content: center; font-family: 'Source Code Pro', monospace; font-size: 13px; color: #5E5E5E">Beeld case</div>
-        <div style="padding: 24px; display: flex; flex-direction: column; gap: 12px">
-          <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Strategie · Kunstendecreet 2028-2032</span>
-          <h3 style="margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 24px; line-height: 1.2; text-transform: uppercase; color: #333333">Negen dossiers, één deadline</h3>
-          <p style="margin: 0; font-size: 16px; line-height: 1.55"><strong>Vraag</strong> Een werkingssubsidie voor vijf jaar, met een plan dat inhoudelijk sterk is en financieel klopt. <strong>Aanpak</strong> Niet in hun plaats schrijven, wel mee structuur bouwen, de beoordeelbaarheid bewaken en de cijferbijlage mee uitwerken. <strong>Resultaat</strong> Negen dossiers, tijdig ingediend.</p>
-        </div>
-      </article>
+      {uitgelicht.map((c) => (
+        <a href={`/werk/${c.slug}/`} style="text-decoration: none; background: #FFFFFF; display: flex; flex-direction: column; gap: 12px; padding: 28px; border-top: 4px solid #E31C60">
+          <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">{c.soort} · {c.kort}</span>
+          <h3 style="margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 24px; line-height: 1.2; text-transform: uppercase; color: #333333">{c.titel}</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #424242"><strong>Vraag</strong> {c.vraag}</p>
+          <span style="margin-top: auto; font-family: 'Source Code Pro', monospace; font-size: 14px; color: #424242; text-decoration: underline">Lees de case</span>
+        </a>
+      ))}
     </div>
   </div>
 </section>
@@ -90,32 +80,15 @@ import Footer from "../components/Footer.astro";
 <section id="schrijfsels" style="max-width: 1200px; margin: 0 auto; padding: 96px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px">
   <div style="flex: 999 1 560px; min-width: 0">
     <h2 style="margin: 0 0 12px; font-family: Oswald, sans-serif; font-weight: 500; font-size: 40px; text-transform: uppercase; color: #333333">Schrijfsels</h2>
-    <p style="margin: 0 0 32px; font-size: 19px; line-height: 1.55; max-width: 620px">Uitnodigingen, in de gebiedende wijs. Wat ik leer in organisaties, met voorbeelden uit de praktijk en iets wat je morgen zelf kunt doen.</p>
-    <a href="#" style="text-decoration: none; display: block; padding: 28px 0; border-top: 1px solid #D6D2CB">
-      <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Waarde van cultuur</span>
-      <span style="display: block; margin-top: 8px; font-family: Oswald, sans-serif; font-size: 30px; text-transform: uppercase; color: #333333">Dit kunstwerk is 5,9 miljoen euro waard</span>
-      <span style="display: block; margin-top: 10px; font-size: 18px; line-height: 1.55; color: #424242">[Inleidende zin van het stuk]</span>
-    </a>
-    <a href="#" style="text-decoration: none; display: block; padding: 28px 0; border-top: 1px solid #D6D2CB">
-      <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Subsidies</span>
-      <span style="display: block; margin-top: 8px; font-family: Oswald, sans-serif; font-size: 30px; text-transform: uppercase; color: #333333">Begin bij je verhaal, niet bij je cijfers</span>
-      <span style="display: block; margin-top: 10px; font-size: 18px; line-height: 1.55; color: #424242">[Inleidende zin van het stuk]</span>
-    </a>
-    <a href="#" style="text-decoration: none; display: block; padding: 28px 0; border-top: 1px solid #D6D2CB">
-      <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Van ambitie naar plan</span>
-      <span style="display: block; margin-top: 8px; font-family: Oswald, sans-serif; font-size: 30px; text-transform: uppercase; color: #333333">Houd zelf zicht op je cijfers</span>
-      <span style="display: block; margin-top: 10px; font-size: 18px; line-height: 1.55; color: #424242">Een boekhouder houdt boeken. Wie zijn eigen cijfers leest, met een draaitabel per activiteit, ziet op tijd wat er schuift.</span>
-    </a>
-    <a href="#" style="text-decoration: none; display: block; padding: 28px 0; border-top: 1px solid #D6D2CB">
-      <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Het grote plaatje</span>
-      <span style="display: block; margin-top: 8px; font-family: Oswald, sans-serif; font-size: 30px; text-transform: uppercase; color: #333333">Teken je werking op één blad</span>
-      <span style="display: block; margin-top: 10px; font-size: 18px; line-height: 1.55; color: #424242">Wat is boven-, onder- of nevengeschikt? Wat raakt elkaar, wat niet? Als het niet op één blad past, heb je het te moeilijk gemaakt.</span>
-    </a>
-    <a href="#" style="text-decoration: none; display: block; padding: 28px 0; border-top: 1px solid #D6D2CB; border-bottom: 1px solid #D6D2CB">
-      <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Twee keer AI</span>
-      <span style="display: block; margin-top: 8px; font-family: Oswald, sans-serif; font-size: 30px; text-transform: uppercase; color: #333333">Artificiële intelligentie rekent. Artistieke intelligentie verbeeldt.</span>
-      <span style="display: block; margin-top: 10px; font-size: 18px; line-height: 1.55; color: #424242">Laat AI voor jou werken, en laat je team verbeelden waar het naartoe wil: een affiche, een reclamespot, een tekening.</span>
-    </a>
+    <p style="margin: 0 0 32px; font-size: 19px; line-height: 1.55; max-width: 620px">Wat ik leer in organisaties, met voorbeelden uit de praktijk en iets wat je morgen zelf kunt doen.</p>
+    {posts.map((p, i) => (
+      <a href={p.url} style={`text-decoration: none; display: block; padding: 28px 0; border-top: 1px solid #D6D2CB${i === posts.length - 1 ? "; border-bottom: 1px solid #D6D2CB" : ""}`}>
+        <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">{p.categorie}</span>
+        <span style="display: block; margin-top: 8px; font-family: Oswald, sans-serif; font-size: 30px; text-transform: uppercase; color: #333333">{p.title}</span>
+        <span style="display: block; margin-top: 10px; font-size: 18px; line-height: 1.55; color: #424242">{p.description}</span>
+      </a>
+    ))}
+    <p style="margin: 24px 0 0"><a href="/schrijfsels/" style="font-family: 'Source Code Pro', monospace; font-size: 15px">Alle schrijfsels →</a></p>
   </div>
   <aside id="tools" style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
     <div style="background: #424242; color: #FFFFFF; padding: 32px; display: flex; flex-direction: column; gap: 14px">
@@ -124,13 +97,11 @@ import Footer from "../components/Footer.astro";
       <span style="font-size: 17px; line-height: 1.55">Een Excel om je actiebegroting en kerncijfers op te bouwen, met handleiding.</span>
       <a href="/tools/begrotingstool-kunstendecreet/" style="align-self: flex-start; font-family: 'Source Code Pro', monospace; font-size: 15px; text-decoration: none; background: #E31C60; color: #FFFFFF; padding: 14px 20px; border-radius: 2px">Download de tool</a>
     </div>
-    <form style="border: 1px solid #D6D2CB; padding: 32px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF">
+    <div style="border: 1px solid #D6D2CB; padding: 32px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF">
       <span style="font-family: Oswald, sans-serif; font-size: 24px; text-transform: uppercase; color: #333333">Nieuwe stukken in je mailbox</span>
-      <span style="font-size: 17px; line-height: 1.55">Elke maand of twee een uitnodiging: een stuk uit de praktijk, een werkvorm of een tool. Voor wie een organisatie draagt in kunst, erfgoed of sociaal-cultureel werk.</span>
-      <label for="mail" style="font-family: 'Source Code Pro', monospace; font-size: 13px">E-mailadres</label>
-      <input id="mail" type="email" placeholder="naam@organisatie.be" style="font-size: 16px; padding: 14px; border: 1px solid #8A8A8A; border-radius: 2px; font-family: inherit">
-      <button type="button" style="font-family: 'Source Code Pro', monospace; font-size: 15px; background: #424242; color: #FFFFFF; border: 0; padding: 14px; border-radius: 2px; cursor: pointer">Schrijf me in</button>
-    </form>
+      <span style="font-size: 17px; line-height: 1.55">Elke maand een nieuw stuk uit de praktijk, een werkvorm of een tool. De nieuwsbrief start begin 2027.</span>
+      <a href="mailto:tijs@doenker.be?subject=Zet%20me%20op%20de%20lijst%20van%20de%20nieuwsbrief" style="font-family: 'Source Code Pro', monospace; font-size: 15px; background: #424242; color: #FFFFFF; padding: 14px; border-radius: 2px; text-align: center; text-decoration: none">Zet me op de lijst</a>
+    </div>
   </aside>
 </section>
 
@@ -140,25 +111,25 @@ import Footer from "../components/Footer.astro";
       <h2 style="margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 40px; text-transform: uppercase; color: #333333">Werkvormen</h2>
       <a href="/wat-ik-doe/#werkvormen" style="font-family: 'Source Code Pro', monospace; font-size: 15px">Alle werkvormen →</a>
     </div>
-    <p style="margin: 0 0 48px; font-size: 19px; line-height: 1.55; max-width: 680px">Hoe ik sessies opbouw, om zelf te gebruiken. Analoog, op groot formaat, en ja: ook met post-its. Telkens met de bron waarop ik me baseerde en een blad om te downloaden.</p>
+    <p style="margin: 0 0 48px; font-size: 19px; line-height: 1.55; max-width: 680px">Hoe ik sessies opbouw, om zelf te gebruiken. Analoog, op groot formaat, en ja: ook met post-its. Telkens met de bron waarop ik me baseerde. Ik werk ze een voor een uit, met een blad om te downloaden.</p>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px">
-      <a href="#" style="text-decoration: none; background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+      <a href="/wat-ik-doe/#werkvormen" style="text-decoration: none; background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 12px">
         <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Gebaseerd op een RASCI</span>
         <span style="font-family: Oswald, sans-serif; font-size: 26px; text-transform: uppercase; color: #333333">Wie beslist? Een kaartspel</span>
         <span style="font-size: 17px; line-height: 1.55; color: #424242">Leg een situatie op tafel waarin het vaag is wie moet beslissen. Iedereen legt tegelijk zijn kaart. Wie vindt er een met vier verschillende kaarten?</span>
-        <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #424242; text-decoration: underline">Download de kaartjes</span>
+        <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #424242; text-decoration: underline">Meer over deze werkvorm</span>
       </a>
-      <a href="#" style="text-decoration: none; background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+      <a href="/wat-ik-doe/#werkvormen" style="text-decoration: none; background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 12px">
         <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Gebaseerd op Deep Democracy</span>
         <span style="font-family: Oswald, sans-serif; font-size: 26px; text-transform: uppercase; color: #333333">Gesprek op voeten</span>
         <span style="font-size: 17px; line-height: 1.55; color: #424242">Een lijn op de vloer, een stelling, en iedereen kiest een plek. Geen debat, wel de vraag: waarom sta je daar?</span>
-        <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #424242; text-decoration: underline">Download de stellingen</span>
+        <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #424242; text-decoration: underline">Meer over deze werkvorm</span>
       </a>
-      <a href="#" style="text-decoration: none; background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+      <a href="/wat-ik-doe/#werkvormen" style="text-decoration: none; background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 12px">
         <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Eigen werkvorm</span>
         <span style="font-family: Oswald, sans-serif; font-size: 26px; text-transform: uppercase; color: #333333">De waardekaart</span>
         <span style="font-size: 17px; line-height: 1.55; color: #424242">Wat maakt jullie werk waardevol, en waarom betaalt iemand ervoor? Trek de lijnen, en kijk welke waarde er geen heeft.</span>
-        <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #424242; text-decoration: underline">Download het A3-blad</span>
+        <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #424242; text-decoration: underline">Meer over deze werkvorm</span>
       </a>
     </div>
   </div>
@@ -177,7 +148,7 @@ import Footer from "../components/Footer.astro";
 
 <section id="over" style="background: #F2EFEA">
   <div style="max-width: 1200px; margin: 0 auto; padding: 96px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
-    <div style="flex: 1 1 320px; aspect-ratio: 4 / 5; max-width: 400px; background: #E4E1DC; display: flex; align-items: center; justify-content: center; font-family: 'Source Code Pro', monospace; font-size: 13px; color: #5E5E5E">Portret Tijs</div>
+    <div class="stripes" aria-hidden="true" style="flex: 1 1 320px; aspect-ratio: 4 / 5; max-width: 400px"></div>
     <div style="flex: 999 1 480px; min-width: 0">
       <h2 style="margin: 0 0 24px; font-family: Oswald, sans-serif; font-weight: 500; font-size: 40px; text-transform: uppercase; color: #333333">Doener en denker</h2>
       <p style="margin: 0 0 18px; font-size: 19px; line-height: 1.6">Als kind wilde ik van alles worden: muzikant, geschiedenisleraar, kok, advocaat. Wat bleef, is mijn drang om te creëren én mijn liefde voor strategie en structuur. Ik gaf les in kunstscholen, werkte in cultuurbeleid en verbouwde ondertussen huizen, tuinen en ideeën.</p>

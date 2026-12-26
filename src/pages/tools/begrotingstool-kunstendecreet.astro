@@ -1,0 +1,43 @@
+---
+import Page from "../../components/Page.astro";
+const onderwerp = encodeURIComponent("Graag de begrotingstool Kunstendecreet");
+const tekst = encodeURIComponent("Dag Tijs,\n\nIk had graag de begrotingstool en de handleiding ontvangen. Je mag me verwittigen bij een nieuwe versie of belangrijke correctie.\n\nOrganisatie:\n\nGroeten,\n");
+---
+<Page title="Begrotingstool Kunstendecreet | Gratis Excel | Doenker" description="Gratis Excel-tool om je begroting voor het Kunstendecreet op te bouwen als platte tabel, gekoppeld aan je doelstellingen, met draaitabellen en twee uitlegvideo's.">
+
+<section class="wrap section" style="padding-top: 64px">
+  <div class="narrow">
+    <p class="label"><a href="/tools/" style="color: inherit; text-decoration: none">Tools</a> · Gratis</p>
+    <h1>Begrotingstool Kunstendecreet</h1>
+    <p class="lead">Een van de grote uitdagingen in een dossier voor het Kunstendecreet is de begroting, en vooral de link tussen die begroting en de inhoudelijke doelstellingen van je plan. Daarom maakte ik een tool die je daarbij helpt.</p>
+    <p>Je bouwt je begroting op als een platte tabel: een strakke structuur van rijen en kolommen, met per regel de activiteit, de doelstelling en de rekening uit het rekeningstelsel van de cijferbijlage. Het grote voordeel: daarna kun je met draaitabellen werken. Zo zie je in een paar klikken wat elke doelstelling kost, en vul je de cijferbijlage in zonder alles opnieuw te tellen.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap section">
+    <div class="narrow">
+      <h2>Vraag de tool aan</h2>
+      <p>Je krijgt de Excel en de handleiding per mail. Ik gebruik je adres alleen om je de tool te bezorgen en je te verwittigen bij een nieuwe versie of een belangrijke correctie. Meer in de <a href="/privacy/">privacyverklaring</a>.</p>
+      <p><a class="btn" href={`mailto:tijs@doenker.be?subject=${onderwerp}&body=${tekst}`}>Mail me de begrotingstool</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="narrow">
+    <h2>Zo werkt de tool</h2>
+    <div class="video"><iframe src="https://www.loom.com/embed/d233ecbd8b9041c3a99c8c6516412f6e" title="Uitleg bij de begrotingstool" loading="lazy" allowfullscreen></iframe></div>
+    <h2 style="margin-top: 64px">Werken met draaitabellen</h2>
+    <p>Hoe je met een platte tabel en draaitabellen je begroting leest en presenteert, en waarom dat zoveel tijd spaart.</p>
+    <div class="video"><iframe src="https://www.loom.com/embed/cefb1d19b09e44df95916537faff46b7" title="Werken met draaitabellen" loading="lazy" allowfullscreen></iframe></div>
+    <p style="margin-top: 48px">Liever iemand die meekijkt naar je begroting en cijferbijlage? <a href="/contact/">Laten we praten.</a></p>
+  </div>
+</section>
+
+</Page>
+
+<style>
+  .video { position: relative; aspect-ratio: 16 / 9; background: #E4E1DC; margin: 24px 0; }
+  .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+</style>

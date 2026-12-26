@@ -1,0 +1,54 @@
+---
+import Page from "../../components/Page.astro";
+import { cases } from "../../data/cases.js";
+
+export function getStaticPaths() {
+  return cases.map((c, i) => ({ params: { slug: c.slug }, props: { c, volgende: cases[(i + 1) % cases.length] } }));
+}
+const { c, volgende } = Astro.props;
+const omschrijving = `${c.titel}. ${c.vraag}`.slice(0, 158);
+---
+<Page title={`${c.titel} | Werk | Doenker`} description={omschrijving}>
+
+<article class="wrap section" style="padding-top: 56px">
+  <div class="narrow" style="margin: 0 auto">
+    <p class="label"><a href="/werk/" style="color: inherit; text-decoration: none">Werk</a> · {c.soort}</p>
+    <h1 style="font-size: 46px">{c.titel}</h1>
+    <p style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #5E5E5E; margin: 20px 0 48px">{c.wie} · {c.jaar}{c.samen ? ` · ${c.samen}` : ""}</p>
+
+    <section class="blok">
+      <span class="step-nr">Vraag</span>
+      <p class="vraag">{c.vraag}</p>
+    </section>
+    <section class="blok">
+      <span class="step-nr">Aanpak</span>
+      {c.aanpak.map((p) => <p>{p}</p>)}
+    </section>
+    <section class="blok">
+      <span class="step-nr">Resultaat</span>
+      {c.resultaat.map((p) => <p>{p}</p>)}
+    </section>
+
+    {c.lees && <p style="margin-top: 32px"><a class="mono-link" href={c.lees.href}>{c.lees.label} →</a></p>}
+
+    <hr style="border: 0; border-top: 1px solid #D6D2CB; margin: 64px 0 32px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px">
+      <a class="mono-link" href="/werk/">← Alle cases</a>
+      <a class="mono-link" href={`/werk/${volgende.slug}/`}>Volgende: {volgende.kort} →</a>
+    </div>
+  </div>
+</article>
+
+<section class="band">
+  <div class="wrap section" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+    <h2 style="margin: 0; font-size: 30px">Iets gelijkaardigs op de plank?</h2>
+    <a class="btn dark" href="/contact/">Laten we praten</a>
+  </div>
+</section>
+
+</Page>
+
+<style>
+  .blok { border-top: 4px solid #E31C60; padding-top: 20px; margin-bottom: 40px; }
+  .vraag { font-size: 23px !important; line-height: 1.45 !important; font-style: italic; }
+</style>
