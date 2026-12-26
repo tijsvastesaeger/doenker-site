@@ -159,6 +159,8 @@ export const cases = [
   },
   {
     slug: "waarde-van-cultuur",
+    beeld: "/wp-content/uploads/2025/10/WhatsApp-Image-2025-10-03-at-09.58.36-3.jpeg",
+    beeldAlt: "Studenten zitten in een kring rond werkbladen van de opera-oefening en rekenen op hun telefoon.",
     pijler: "Delen",
     titel: "Wat is cultuur waard?",
     kort: "Artevelde",
@@ -176,6 +178,8 @@ export const cases = [
   },
   {
     slug: "makers-onder-elkaar",
+    beeld: "/img/case-makers.jpg",
+    beeldAlt: "Roze post-its met woorden als verlies, hoofd, geblokkeerd en vlinderen liggen in een kring rond een kaarsje op een oosters tapijt.",
     pijler: "Delen",
     titel: "Makers onder elkaar",
     kort: "Timelab",
