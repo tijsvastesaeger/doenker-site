@@ -95,7 +95,25 @@ import Page from "../components/Page.astro";
     <p>Werkvormen bedenken is wat ik het allerliefst doe. Voor elke vraag zoek ik een vorm die mensen laat denken, praten en kiezen. Ik werk graag analoog, op groot formaat, en met werkvormen die iedereen aan het woord laten. Een SWO-ART in plaats van een gewone SWOT, omdat die meer diepte geeft. Een gesprek op voeten, gebaseerd op Deep Democracy. Rollenspellen met ruimte voor observatoren. Een kaartspel om uit te klaren wie waarover beslist.</p>
     <p>Een deel daarvan deel ik als blad om zelf te gebruiken, bij de <a href="/tools/">tools</a>.</p>
   </div>
+  <div class="werkvorm-beelden">
+    <figure>
+      <img src="/img/werkvorm-wie-beslist.jpg" alt="Kaarten met rollen in een organisatie liggen in rijen op een houten tafel, deelnemers schuiven ze rond." loading="lazy">
+      <figcaption>Wie beslist? Elke rol in de organisatie krijgt een kaart. Per beslissing leggen de deelnemers samen wie wat doet.</figcaption>
+    </figure>
+    <figure>
+      <video src="/img/werkvorm-tijdslijn.mp4" poster="/img/werkvorm-tijdslijn.jpg" autoplay muted loop playsinline aria-label="Handen schrijven post-its op een lange tijdslijn met een baan per rol."></video>
+      <figcaption>Eén tijdslijn, een baan per rol. Zo zie je hoe parallelle processen in elkaar haken.</figcaption>
+    </figure>
+  </div>
 </section>
+<style>
+  .werkvorm-beelden { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 40px; align-items: flex-start; }
+  .werkvorm-beelden figure { margin: 0; }
+  .werkvorm-beelden figure:first-child { flex: 2 1 420px; }
+  .werkvorm-beelden figure:last-child { flex: 1 1 240px; max-width: 360px; }
+  .werkvorm-beelden img, .werkvorm-beelden video { width: 100%; height: auto; display: block; }
+  .werkvorm-beelden figcaption { font-family: 'Source Code Pro', monospace; font-size: 13px; line-height: 1.5; color: #5E5E5E; margin-top: 10px; }
+</style>
 
 <section class="band section">
   <div class="wrap">
