@@ -85,6 +85,8 @@ export const cases = [
   },
   {
     slug: "landschapstekening-circus",
+    beeld: "/img/case-circus.jpg",
+    beeldAlt: "Vellen papier vol roze post-its met handgeschreven inzichten op een donkere vloer, na de focusgroep over ruimte en infrastructuur. Op een post-it staat: circustent zit in het DNA van circus.",
     pijler: "Denken",
     titel: "Het werkveld spreekt voor de landschapstekening",
     kort: "Circuscentrum",
