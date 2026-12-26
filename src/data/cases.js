@@ -64,6 +64,26 @@ export const cases = [
     ],
   },
   {
+    slug: "bedrijfserfgoed-etwie",
+    pijler: "Doen",
+    titel: "Een gedeelde visie op bedrijfserfgoed",
+    kort: "ETWIE",
+    soort: "Visievorming",
+    wie: "ETWIE, met een werkgroep uit erfgoed, archief, onderzoek, overheid en bedrijfsleven",
+    jaar: "2025",
+    beeld: "/img/case-etwie.jpg",
+    beeldAlt: "Werksessie in de voormalige elektriciteitscentrale van een blauwsteengroeve: een lange papieren matrix vol post-its op een blok blauwsteen, met een open boek met luchtfoto's van de groeve. Op de achtergrond werken deelnemers aan tafels, naast gele helmen.",
+    vraag: "Bedrijfserfgoed zit verspreid over musea, archieven, bedrijven en onderzoekers, elk met een eigen logica. Hoe maak je daar samen één verhaal en één plan van?",
+    aanpak: [
+      "Vier werksessies tussen april en september 2025 met een werkgroep van een vijftiental partners: musea, archieven, erfgoedcellen, universiteiten, het Agentschap Onroerend Erfgoed, FARO, en bedrijven als KBC en D'Ieteren. We kwamen telkens samen op een plek die zelf bedrijfserfgoed is: Maison Vervloet in Molenbeek, het Felixarchief in Antwerpen, de voormalige elektriciteitscentrale van de blauwsteengroeve Carrières du Hainaut in Zinnik, en Liberas in Gent.",
+      "Iedereen bracht bij de start een voorwerp mee als ijsbreker. Daarna schreven we samen een driver statement: wat is de situatie, waarom is dat een probleem, wat is er nodig? Met Sociocratie 3.0 als kader stelden we elk voorstel stap voor stap bij tot er consent was, in plaats van te stemmen met een meerderheid. We maakten een rollenmatrix, een longlist van acties op korte en langere termijn, en lieten de groep prioriteren.",
+      "Voor de actie die het sterkst naar boven kwam, een praktische gids om bedrijven te prikkelen, legden we eerst een definitie van succes vast op drie niveaus: bedrijven worden zich bewust van hun erfgoed, ze komen in actie, en ze worden ambassadeur voor andere bedrijven.",
+    ],
+    resultaat: [
+      "Een gedragen driver statement, een prioriteitenlijst voor de komende zes maanden, achttien maanden en zes jaar, en de bouwstenen voor een gids voor bedrijven. ETWIE schreef op basis van de sessies een visienota. Bij het nalezen stelde ik voor om die om te draaien: geen verslag van het traject meer, maar een nota die wil overtuigen, met de procesbeschrijving achteraan. Ik maakte er een aanzet van in de vorm van een magazine, “Verleden in bedrijf”, met tien uitnodigingen aan iedereen die bij bedrijfserfgoed betrokken is, een groeipad tot 2031 en proeftuinen als voorbeeld.",
+    ],
+  },
+  {
     slug: "landschapstekening-circus",
     pijler: "Denken",
     titel: "Het werkveld spreekt voor de landschapstekening",
