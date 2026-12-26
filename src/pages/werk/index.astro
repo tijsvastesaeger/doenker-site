@@ -14,17 +14,22 @@ import { cases, opdrachtgevers } from "../../data/cases.js";
 
 <section class="band">
   <div class="wrap section">
-    <div class="grid" style="gap: 32px">
-      {cases.map((c) => (
-        <a href={`/werk/${c.slug}/`} class="card case-card">
-          <span class="step-nr">{c.soort} · {c.jaar}</span>
-          <h2 style="font-size: 26px; margin-bottom: 12px">{c.titel}</h2>
-          <p style="font-size: 16px; margin: 0 0 8px; color: #5E5E5E">{c.wie}</p>
-          <p style="font-size: 17px; margin: 0 0 20px">{c.vraag}</p>
-          <span class="mono-link" style="margin-top: auto; text-decoration: underline">Lees de case →</span>
-        </a>
-      ))}
-    </div>
+    {[["Doen", "Strategie en procesbegeleiding", "/wat-ik-doe/#doen"], ["Denken", "Onderzoek", "/wat-ik-doe/#denken"]].map(([p, titel, link]) => (
+      <div style="margin-bottom: 56px">
+        <p class="label" style="margin-bottom: 20px"><a href={link} style="color: inherit; text-decoration: none">{p} · {titel}</a></p>
+        <div class="grid" style="gap: 32px">
+          {cases.filter((c) => c.pijler === p).map((c) => (
+            <a href={`/werk/${c.slug}/`} class="card case-card">
+              <span class="step-nr">{c.soort} · {c.jaar}</span>
+              <h2 style="font-size: 26px; margin-bottom: 12px">{c.titel}</h2>
+              <p style="font-size: 16px; margin: 0 0 8px; color: #5E5E5E">{c.wie}</p>
+              <p style="font-size: 17px; margin: 0 0 20px">{c.vraag}</p>
+              <span class="mono-link" style="margin-top: auto; text-decoration: underline">Lees de case →</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    ))}
   </div>
 </section>
 

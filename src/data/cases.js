@@ -3,6 +3,7 @@
 export const cases = [
   {
     slug: "de40-design-museum-gent",
+    pijler: "Doen",
     titel: "Veertig Gentenaars adviseren Design Museum Gent",
     kort: "DE40",
     soort: "Participatie",
@@ -19,6 +20,7 @@ export const cases = [
   },
   {
     slug: "n100-gemeenschapscentra-brussel",
+    pijler: "Doen",
     titel: "Een missiekompas voor de Brusselse gemeenschapscentra",
     kort: "N100",
     soort: "Participatie en strategie",
@@ -37,6 +39,7 @@ export const cases = [
   },
   {
     slug: "bruzz",
+    pijler: "Doen",
     titel: "Het hele team aan het woord",
     kort: "BRUZZ",
     soort: "Strategie",
@@ -53,6 +56,7 @@ export const cases = [
   },
   {
     slug: "landschapstekening-circus",
+    pijler: "Denken",
     titel: "Het werkveld spreekt voor de landschapstekening",
     kort: "Circuscentrum",
     soort: "Onderzoek",
@@ -69,6 +73,7 @@ export const cases = [
   },
   {
     slug: "ai-studie-fia",
+    pijler: "Denken",
     titel: "Wat AI doet met werk in kunst en media",
     kort: "FIA",
     soort: "Onderzoek",
@@ -87,6 +92,7 @@ export const cases = [
   },
   {
     slug: "negen-dossiers-kunstendecreet",
+    pijler: "Doen",
     titel: "Negen dossiers, één deadline",
     kort: "Kunstendecreet",
     soort: "Strategie en subsidies",
