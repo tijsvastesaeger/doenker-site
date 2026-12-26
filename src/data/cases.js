@@ -138,6 +138,8 @@ export const cases = [
   },
   {
     slug: "bisart",
+    beeld: "/img/case-bisart.jpg",
+    beeldAlt: "Flipchart met een schets van een ondernemingsplan: een hart met missie, daaronder het productenportfolio, een boog met waarom naar de klant, geld en begroting, een kronkellijn voor de marketingstrategie, en bovenaan een financieel plan met uitgaven en inkomsten.",
     pijler: "Delen",
     titel: "Van artistieke praktijk naar leefbare loopbaan",
     kort: "BISART",
