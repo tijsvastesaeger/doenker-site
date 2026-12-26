@@ -201,5 +201,5 @@ export const opdrachtgevers = [
   "Woesh", "Alexander Vantournhout", "Kunstencentrum Vooruit", "Democrazy", "Fietsersbond", "Gate 15",
   "Antwerps Studenten Overleg", "Dutch Music Export", "Publiq", "Mediarte", "Jeugd & Muziek Mechelen",
   "Flanders DC", "Agentschap Ondernemen", "Z33", "VESPA Antwerpen", "Timelab", "KASK & Conservatorium",
-  "BLOMMM", "Monsieur Boudin", "Bookz&Booze", "ETWIE", "Bibliotheek Oostende",
+  "BLOMMM", "Monsieur Boudin", "Bookz&Booze", "ETWIE", "Bibliotheek Oostende", "Uitwijken", "Theater aan Zee",
 ];
