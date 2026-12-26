@@ -3,11 +3,11 @@ import Base from "../layouts/Base.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { cases } from "../data/cases.js";
-const uitgelicht = ["de40-design-museum-gent", "n100-gemeenschapscentra-brussel", "landschapstekening-circus"].map((s) => cases.find((c) => c.slug === s));
+const uitgelicht = ["de40-design-museum-gent", "n100-gemeenschapscentra-brussel"].map((s) => cases.find((c) => c.slug === s));
 const posts = Object.values(import.meta.glob("./schrijfsels/*.md", { eager: true }))
   .map((p) => ({ ...p.frontmatter, url: p.url }))
   .sort((a, b) => b.date.localeCompare(a.date))
-  .slice(0, 5);
+  .slice(0, 3);
 ---
 <Base title="Doenker | Een doener en denker voor organisaties met een verhaal" description="Tijs Vastesaeger begeleidt organisaties en ondernemingen met een verhaal, vaak in de cultuursector, bij strategie, beleidsplannen, onderzoek en participatie. Gent, sinds 2009.">
 <div style="font-family: 'Source Serif 4', Georgia, serif; color: #424242; background: #FBFAF8; width: 100%">
@@ -18,7 +18,7 @@ const posts = Object.values(import.meta.glob("./schrijfsels/*.md", { eager: true
   <div style="flex: 999 1 560px; min-width: 0">
     <p style="margin: 0 0 20px; font-family: 'Source Code Pro', monospace; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: #C2164F">voor organisaties met een verhaal, sinds 2009</p>
     <h1 style="margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 60px; line-height: 1.08; text-transform: uppercase; color: #333333">Een doener en denker voor u.</h1>
-    <p style="margin: 28px 0 0; font-size: 21px; line-height: 1.55; max-width: 640px">Ik help organisaties en ondernemingen met een verhaal om te kiezen wat ze willen, en dat ook waar te maken. Vaak in kunst, erfgoed en sociaal-cultureel werk, maar niet alleen daar. Ik stap een tijd mee in je organisatie, denk mee als collega en kijk tegelijk met een frisse blik. Met een hart voor mensen en inhoud, en een passie voor Excel.</p>
+    <p style="margin: 28px 0 0; font-size: 21px; line-height: 1.55; max-width: 640px">Waar doen en denken, cijfers en mensen, weten en voelen elkaar raken, daar werk ik het liefst. Ik help organisaties en ondernemingen met een verhaal om te kiezen wat ze willen, en dat ook waar te maken. Vaak in kunst, erfgoed en sociaal-cultureel werk, maar niet alleen daar.</p>
     <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 36px">
       <a href="/contact/" style="font-family: 'Source Code Pro', monospace; font-size: 15px; text-decoration: none; background: #424242; color: #FFFFFF; padding: 16px 24px; border-radius: 2px">Plan een kennismaking</a>
       <a href="/werk/" style="font-family: 'Source Code Pro', monospace; font-size: 15px; padding: 16px 8px; color: #424242">Bekijk het werk →</a>
@@ -77,15 +77,20 @@ const posts = Object.values(import.meta.glob("./schrijfsels/*.md", { eager: true
   </div>
 </section>
 
-<section id="schrijfsels" style="max-width: 1200px; margin: 0 auto; padding: 96px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px">
+<section id="schrijfsels" style="max-width: 1200px; margin: 0 auto 96px; padding: 96px 40px 0; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px">
   <div style="flex: 999 1 560px; min-width: 0">
     <h2 style="margin: 0 0 12px; font-family: Oswald, sans-serif; font-weight: 500; font-size: 40px; text-transform: uppercase; color: #333333">Schrijfsels</h2>
     <p style="margin: 0 0 32px; font-size: 19px; line-height: 1.55; max-width: 620px">Wat ik leer in organisaties, met voorbeelden uit de praktijk en iets wat je morgen zelf kunt doen.</p>
-    {posts.map((p, i) => (
-      <a href={p.url} style={`text-decoration: none; display: block; padding: 28px 0; border-top: 1px solid #D6D2CB${i === posts.length - 1 ? "; border-bottom: 1px solid #D6D2CB" : ""}`}>
+    <a href={posts[0].url} style="text-decoration: none; display: block; padding: 32px; background: #FFFFFF; border-top: 4px solid #E31C60; margin-bottom: 8px">
+      <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Nieuwste · {posts[0].categorie}</span>
+      <span style="display: block; margin-top: 10px; font-family: Oswald, sans-serif; font-size: 34px; line-height: 1.15; text-transform: uppercase; color: #333333">{posts[0].title}</span>
+      <span style="display: block; margin-top: 12px; font-size: 19px; line-height: 1.55; color: #424242">{posts[0].description}</span>
+      <span style="display: block; margin-top: 16px; font-family: 'Source Code Pro', monospace; font-size: 14px; color: #424242; text-decoration: underline">Lees verder</span>
+    </a>
+    {posts.slice(1).map((p, i, arr) => (
+      <a href={p.url} style={`text-decoration: none; display: block; padding: 20px 0; border-top: 1px solid #D6D2CB${i === arr.length - 1 ? "; border-bottom: 1px solid #D6D2CB" : ""}`}>
         <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">{p.categorie}</span>
-        <span style="display: block; margin-top: 8px; font-family: Oswald, sans-serif; font-size: 30px; text-transform: uppercase; color: #333333">{p.title}</span>
-        <span style="display: block; margin-top: 10px; font-size: 18px; line-height: 1.55; color: #424242">{p.description}</span>
+        <span style="display: block; margin-top: 6px; font-family: Oswald, sans-serif; font-size: 24px; text-transform: uppercase; color: #333333">{p.title}</span>
       </a>
     ))}
     <p style="margin: 24px 0 0"><a href="/schrijfsels/" style="font-family: 'Source Code Pro', monospace; font-size: 15px">Alle schrijfsels →</a></p>
@@ -95,7 +100,7 @@ const posts = Object.values(import.meta.glob("./schrijfsels/*.md", { eager: true
       <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #FF8FB3">Gratis tool</span>
       <span style="font-family: Oswald, sans-serif; font-size: 26px; text-transform: uppercase">Begrotingstool Kunstendecreet</span>
       <span style="font-size: 17px; line-height: 1.55">Een Excel om je actiebegroting en kerncijfers op te bouwen, met handleiding.</span>
-      <a href="/tools/begrotingstool-kunstendecreet/" style="align-self: flex-start; font-family: 'Source Code Pro', monospace; font-size: 15px; text-decoration: none; background: #E31C60; color: #FFFFFF; padding: 14px 20px; border-radius: 2px">Download de tool</a>
+      <a href="/tools/begrotingstool-kunstendecreet/" style="align-self: flex-start; font-family: 'Source Code Pro', monospace; font-size: 15px; text-decoration: none; background: #E31C60; color: #FFFFFF; padding: 14px 20px; border-radius: 2px">Naar de tool</a>
     </div>
     <div style="border: 1px solid #D6D2CB; padding: 32px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF">
       <span style="font-family: Oswald, sans-serif; font-size: 24px; text-transform: uppercase; color: #333333">Nieuwe stukken in je mailbox</span>
@@ -105,59 +110,11 @@ const posts = Object.values(import.meta.glob("./schrijfsels/*.md", { eager: true
   </aside>
 </section>
 
-<section id="werkvormen" style="background: #F2EFEA; margin-bottom: 96px">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 96px 40px; box-sizing: border-box">
-    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 16px">
-      <h2 style="margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 40px; text-transform: uppercase; color: #333333">Werkvormen</h2>
-      <a href="/wat-ik-doe/#werkvormen" style="font-family: 'Source Code Pro', monospace; font-size: 15px">Alle werkvormen →</a>
-    </div>
-    <p style="margin: 0 0 48px; font-size: 19px; line-height: 1.55; max-width: 680px">Hoe ik sessies opbouw, om zelf te gebruiken. Analoog, op groot formaat, en ja: ook met post-its. Telkens met de bron waarop ik me baseerde. Ik werk ze een voor een uit, met een blad om te downloaden.</p>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px">
-      <a href="/wat-ik-doe/#werkvormen" style="text-decoration: none; background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-        <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Gebaseerd op een RASCI</span>
-        <span style="font-family: Oswald, sans-serif; font-size: 26px; text-transform: uppercase; color: #333333">Wie beslist? Een kaartspel</span>
-        <span style="font-size: 17px; line-height: 1.55; color: #424242">Leg een situatie op tafel waarin het vaag is wie moet beslissen. Iedereen legt tegelijk zijn kaart. Wie vindt er een met vier verschillende kaarten?</span>
-        <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #424242; text-decoration: underline">Meer over deze werkvorm</span>
-      </a>
-      <a href="/wat-ik-doe/#werkvormen" style="text-decoration: none; background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-        <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Gebaseerd op Deep Democracy</span>
-        <span style="font-family: Oswald, sans-serif; font-size: 26px; text-transform: uppercase; color: #333333">Gesprek op voeten</span>
-        <span style="font-size: 17px; line-height: 1.55; color: #424242">Een lijn op de vloer, een stelling, en iedereen kiest een plek. Geen debat, wel de vraag: waarom sta je daar?</span>
-        <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #424242; text-decoration: underline">Meer over deze werkvorm</span>
-      </a>
-      <a href="/wat-ik-doe/#werkvormen" style="text-decoration: none; background: #FFFFFF; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-        <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Eigen werkvorm</span>
-        <span style="font-family: Oswald, sans-serif; font-size: 26px; text-transform: uppercase; color: #333333">De waardekaart</span>
-        <span style="font-size: 17px; line-height: 1.55; color: #424242">Wat maakt jullie werk waardevol, en waarom betaalt iemand ervoor? Trek de lijnen, en kijk welke waarde er geen heeft.</span>
-        <span style="font-family: 'Source Code Pro', monospace; font-size: 14px; color: #424242; text-decoration: underline">Meer over deze werkvorm</span>
-      </a>
-    </div>
-  </div>
-</section>
 
-<section id="rocquigny" style="max-width: 1200px; margin: 0 auto 96px; padding: 0 40px; box-sizing: border-box">
-  <div style="display: flex; flex-wrap: wrap; border: 1px solid #D6D2CB; background: #FFFFFF">
-    <img src="/img/rocquigny-ochtend.jpg" alt="Ochtendlucht boven de weide in Rocquigny, met een rij kale bomen" width="1600" height="864" loading="lazy" style="flex: 1 1 360px; min-height: 320px; width: 0; min-width: 0; height: auto; align-self: stretch; object-fit: cover; object-position: 60% 50%; display: block" />
-    <div style="flex: 999 1 420px; min-width: 0; padding: 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; justify-content: center">
-      <span style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #C2164F">Rocquigny, Ardennen</span>
-      <h2 style="margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 36px; line-height: 1.1; text-transform: uppercase; color: #333333">Scherm uit. Denken aan.</h2>
-      <p style="margin: 0; font-size: 18px; line-height: 1.6">Neem je team of bestuur een of twee dagen mee naar de Ardennen. Echte gesprekken, analoog, voor de keuzes die in een vergaderzaal niet lukken.</p>
-    </div>
-  </div>
-</section>
 
-<section id="over" style="background: #F2EFEA">
-  <div style="max-width: 1200px; margin: 0 auto; padding: 96px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
-    <div class="stripes" aria-hidden="true" style="flex: 1 1 320px; aspect-ratio: 4 / 5; max-width: 400px"></div>
-    <div style="flex: 999 1 480px; min-width: 0">
-      <h2 style="margin: 0 0 24px; font-family: Oswald, sans-serif; font-weight: 500; font-size: 40px; text-transform: uppercase; color: #333333">Doener en denker</h2>
-      <p style="margin: 0 0 18px; font-size: 19px; line-height: 1.6">Als kind wilde ik van alles worden: muzikant, geschiedenisleraar, kok, advocaat. Wat bleef, is mijn drang om te creëren én mijn liefde voor strategie en structuur. Ik gaf les in kunstscholen, werkte in cultuurbeleid en verbouwde ondertussen huizen, tuinen en ideeën.</p>
-      <p style="margin: 0 0 18px; font-size: 19px; line-height: 1.6">Ik was raadgever cultuur op het kabinet van de Vlaamse minister en kabinetschef cultuur in Gent. Vandaag ben ik zelfstandige in de derde generatie, docent aan KASK en medeoprichter van het collectief Stuurkunst.</p>
-      <p style="margin: 0 0 18px; font-size: 19px; line-height: 1.6">Mijn logo is een Venn-diagram. Daar waar doen en denken, cijfers en mensen, weten en voelen elkaar raken, werk ik het liefst. Ik maak graag iets met mijn handen, en ik maak even graag een draaitabel.</p>
-      <a href="/over/" style="font-family: 'Source Code Pro', monospace; font-size: 15px">Meer over mij →</a>
-    </div>
-  </div>
-</section>
+
+
+
 
 <Footer />
 
