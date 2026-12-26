@@ -121,7 +121,7 @@ export const cases = [
       "Ik ben mee coördinator van het programma en was coach-coördinator van de groepen in Gent: van het intakegesprek tot de begeleiding van elke deelnemer, met gastdocenten die elk hun eigen expertise meebrengen.",
     ],
     resultaat: [
-      "Elk jaar meerdere groepen in Antwerpen, Gent en Vlaams-Brabant. Deelnemers gaven het traject in de evaluaties gemiddeld rond acht op tien. Na afloop starten sommigen in bijberoep, anderen in hoofdberoep.",
+      "Elk jaar meerdere groepen in Antwerpen, Gent en Vlaams-Brabant. In de tevredenheidsmetingen scoorden deelnemers het traject rond acht op tien. Na afloop starten sommigen in bijberoep, anderen in hoofdberoep.",
     ],
   },
   {
