@@ -103,6 +103,25 @@ export const cases = [
     ],
   },
   {
+    slug: "circusvriendelijk-lokaal-beleid",
+    pijler: "Denken",
+    titel: "Wat maakt een gemeente circusvriendelijk?",
+    kort: "Circuscentrum",
+    soort: "Vooronderzoek",
+    wie: "Circuscentrum, steunpunt voor de circussector",
+    jaar: "2022-2023",
+    samen: "samen met Matilde Ruppert (Circuscentrum)",
+    vraag: "Vlaanderen heeft een circusdecreet, maar in de meeste steden en gemeenten ontbreekt een kader voor circus. Wat hebben lokale besturen nodig om circus een plek te geven, en wat vraagt het werkveld zelf?",
+    aanpak: [
+      "Tussen oktober 2022 en maart 2023 voerden we twaalf gesprekken: met reizende circussen, artiesten, ateliers, festivals, werkplaatsen en lokale beleidsmakers, ambtenaren en schepenen.",
+      "Uit bestaande reglementen, bestuursakkoorden en beleidsteksten haalden we 21 mogelijke acties. Het werkveld koos er telkens vijf uit: drie die henzelf zouden helpen, twee die de hele sector vooruit helpen. De tien die overbleven, legden we voor aan beleidsmakers, samen met de vraag wat er nodig is om ze te realiseren en wie dat moet doen. Stellingen in de vorm van dilemma's brachten de argumenten op tafel.",
+    ],
+    resultaat: [
+      "Een eindrapport dat geen eindpunt wil zijn maar een vertrekpunt, met vijf oproepen aan lokale besturen: geloof in de kracht van circus, betrek de lokale circusactoren, maak ruimte voor circus, investeer erin en communiceer erover.",
+      "Daarbij concrete vervolgstappen voor Circuscentrum, zoals een online toolkit voor circusvriendelijk beleid en een korte lobbyopleiding voor lokale circusactoren.",
+    ],
+  },
+  {
     slug: "ai-studie-fia",
     pijler: "Denken",
     titel: "Wat AI doet met werk in kunst en media",
