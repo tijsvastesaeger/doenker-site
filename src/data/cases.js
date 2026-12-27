@@ -62,6 +62,7 @@ export const cases = [
     resultaat: [
       "Bijna het hele team kreeg de kans om zijn zeg te doen voordat er een letter van het plan geschreven was. Het verdere schrijfwerk lag bij de organisatie zelf.",
     ],
+    lees: { href: "https://www.bruzz.be/over-bruzz", label: "Lees het beleidsplan 2026-2030 van BRUZZ" },
   },
   {
     slug: "bedrijfserfgoed-etwie",
