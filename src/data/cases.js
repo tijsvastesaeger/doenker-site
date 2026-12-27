@@ -3,6 +3,7 @@
 export const cases = [
   {
     slug: "de40-design-museum-gent",
+    video: { src: "/img/de40-overdracht.mp4", poster: "/img/de40-overdracht.jpg", bijschrift: "Video bij de overhandiging van het rapport, juni 2025. Video: Atelier Lattrez (Liese Lattrez, Wannes Nimmegeers)" },
     pijler: "Doen",
     titel: "Veertig Gentenaars adviseren Design Museum Gent",
     kort: "DE40",

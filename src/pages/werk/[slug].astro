@@ -29,6 +29,7 @@ const omschrijving = `${c.titel}. ${c.vraag}`.slice(0, 158);
       <span class="step-nr">Resultaat</span>
       {c.resultaat.map((p) => <p>{p}</p>)}
     </section>
+    {c.video && <figure style="margin: 48px 0 0"><video controls preload="none" playsinline poster={c.video.poster} style="width: 100%; height: auto; display: block; background: #333"><source src={c.video.src} type="video/mp4"></video>{c.video.bijschrift && <figcaption style="font-family: 'Source Code Pro', monospace; font-size: 13px; color: #5E5E5E; margin-top: 8px">{c.video.bijschrift}</figcaption>}</figure>}
 
     {c.lees && <p style="margin-top: 32px"><a class="mono-link" href={c.lees.href}>{c.lees.label} →</a></p>}
 
